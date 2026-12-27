@@ -53,17 +53,17 @@ An ongoing college minor project exploring campus bus tracking and ETA predictio
 - Google Cloud Arcade — Novice Tier
 - One-month internship at Crime Branch, Indore
 
+
 ## 📈 GitHub Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yuvrajjpanwar&bg_color=0d0b18&color=b99aff&line=8b5cf6&point=e9d5ff&area=true&hide_border=true" />
-
-<img src="https://github-readme-stats.vercel.app/api?username=yuvrajjpanwar&show_icons=true&hide_border=true&bg_color=0d0b18&title_color=b99aff&icon_color=9b7ae8&text_color=d8d2e8" height="165" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuvrajjpanwar&layout=compact&hide_border=true&bg_color=0d0b18&title_color=b99aff&text_color=d8d2e8" height="165" />
+<img width="100%"
+src="https://github-readme-activity-graph.vercel.app/graph?username=yuvrajjpanwar&bg_color=0d0b18&color=b99aff&line=8b5cf6&point=e9d5ff&area=true&hide_border=true"
+alt="GitHub activity graph" />
 
 </div>
+
 
 
 <h2 align="center">👾 Contribution Arcade</h2>
