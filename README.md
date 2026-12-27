@@ -65,11 +65,25 @@ An ongoing college minor project exploring campus bus tracking and ETA predictio
 
 </div>
 
-## 👾 Contribution Arcade
 
-*Your contributions, turned into a pixel adventure.*
+<h2 align="center">👾 Contribution Arcade</h2>
 
-<!-- Space Invaders animation will be added here -->
+<p align="center">
+  <i>Every contribution is another level completed.</i>
+</p>
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/yuvrajjpanwar/yuvrajjpanwar/output/commit-invaders-dark.svg">
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/yuvrajjpanwar/yuvrajjpanwar/output/commit-invaders.svg">
+  <img
+    src="https://raw.githubusercontent.com/yuvrajjpanwar/yuvrajjpanwar/output/commit-invaders.svg"
+    width="100%"
+    alt="Space Invaders GitHub contribution animation">
+</picture>
 
 <div align="center">
 
